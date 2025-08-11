@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:shapes="clr-namespace:Microsoft.Maui.Controls.Shapes;assembly=Microsoft.Maui.Controls"
+    x:Class="SupliMed.Views.LoadingPage"
+    BackgroundColor="{StaticResource PrimaryGreen}"
+    Shell.NavBarIsVisible="False"
+    Padding="24">
+
+    <Grid RowDefinitions="*,Auto">
+        <!-- Logo central -->
+        <Image Grid.Row="0"
+            Source="logo_mark_white.png"
+            HeightRequest="120"
+            HorizontalOptions="Center"
+            VerticalOptions="Center"
+            Aspect="AspectFit" />
+        <!-- só o símbolo branco -->
+
+        <!-- Indicador: 3 bolinhas -->
+            <HorizontalStackLayout
+            Grid.Row="1"
+            Spacing="10"
+            HorizontalOptions="Center"
+            VerticalOptions="End"
+            Margin="0,0,0,24">
+                <shapes:Ellipse x:Name="Dot1" WidthRequest="10" HeightRequest="10" Fill="White" Opacity="0.3"/>
+                <shapes:Ellipse x:Name="Dot2" WidthRequest="10" HeightRequest="10" Fill="White" Opacity="0.3"/>
+                <shapes:Ellipse x:Name="Dot3" WidthRequest="10" HeightRequest="10" Fill="White" Opacity="0.3"/>
+            </HorizontalStackLayout>
+    </Grid>
+</ContentPage>

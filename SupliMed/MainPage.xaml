@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="White"
+    x:Class="SupliMed.MainPage"
+    Padding="24">
+
+    <ContentPage.Resources>
+        <!-- Paleta -->
+        <Color x:Key="PrimaryGreen">#4F7954</Color>
+        <Color x:Key="Black">#000000</Color>
+        <Color x:Key="White">#FFFFFF</Color>
+
+        <!-- Estilos -->
+        <Style TargetType="Label" x:Key="TitleText">
+            <Setter Property="FontSize" Value="28"/>
+            <Setter Property="FontAttributes" Value="Bold"/>
+            <Setter Property="HorizontalTextAlignment" Value="Center"/>
+            <Setter Property="TextColor" Value="{StaticResource PrimaryGreen}"/>
+        </Style>
+
+        <Style TargetType="Label" x:Key="SubtitleText">
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="FontAttributes" Value="Bold"/>
+            <Setter Property="HorizontalTextAlignment" Value="Center"/>
+            <Setter Property="TextColor" Value="{StaticResource Black}"/>
+        </Style>
+
+        <Style TargetType="Label" x:Key="BodyText">
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="HorizontalTextAlignment" Value="Center"/>
+            <Setter Property="TextColor" Value="{StaticResource Black}"/>
+        </Style>
+
+        <Style TargetType="Button" x:Key="PrimaryButton">
+            <Setter Property="BackgroundColor" Value="{StaticResource PrimaryGreen}"/>
+            <Setter Property="TextColor" Value="{StaticResource White}"/>
+            <Setter Property="CornerRadius" Value="8"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="HeightRequest" Value="48"/>
+        </Style>
+    </ContentPage.Resources>
+
+    <Grid RowDefinitions="*,Auto">
+
+        <!-- Conteúdo central -->
+        <VerticalStackLayout
+            Grid.Row="0"
+            Spacing="32"
+            VerticalOptions="Center"
+            HorizontalOptions="Center">
+
+            <!-- Logo -->
+            <Image
+                Source="logo_suplimed.png"
+                HeightRequest="120"
+                HorizontalOptions="Center" />
+
+            <!-- Nome do App -->
+            <!--<Label Text="SupliMed"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   HorizontalTextAlignment="Center"
+                   TextColor="{StaticResource PrimaryGreen}" />-->
+
+            <!-- Texto de Boas-vindas -->
+            <VerticalStackLayout Spacing="8" Padding="0,8,0,0">
+                <Label Text="Olá! Seja bem-vindo(a) ao SupliMed."
+                       FontSize="18"
+                       FontAttributes="Bold"
+                       HorizontalTextAlignment="Center"
+                       TextColor="Black" />
+                <Label 
+                    Text="Organize seus suplementos e medicamentos, receba alertas nos horários certos e controle seu estoque com facilidade."
+                    FontSize="14"
+                    HorizontalTextAlignment="Center"
+                    TextColor="Black" />
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+
+        <!-- Botão fixo no rodapé -->
+        <Button
+            Grid.Row="1"
+            Text="Avançar"
+            BackgroundColor="{StaticResource PrimaryGreen}"
+            TextColor="White"
+            CornerRadius="8"
+            FontSize="16"
+            HeightRequest="48"
+            Command="{Binding NextCommand}" />
+    </Grid>
+</ContentPage>
+
