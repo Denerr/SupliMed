@@ -89,7 +89,7 @@
             CornerRadius="8"
             FontSize="16"
             HeightRequest="48"
-            Command="{Binding NextCommand}" />
+            Clicked="OnAvancarClicked" />
     </Grid>
 </ContentPage>
 

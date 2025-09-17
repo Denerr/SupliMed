@@ -8,7 +8,8 @@ namespace SupliMed
         {
             InitializeComponent();
 
-            MainPage = new LoadingPage();
+            MainPage = new NavigationPage(new LoadingPage());
+            //MainPage = new LoadingPage();
         }
     }
 }
